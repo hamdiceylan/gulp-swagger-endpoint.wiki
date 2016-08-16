@@ -2,5 +2,6 @@ Welcome to the gulp-swagger-endpoint wiki!
 
 ToDo List:
 
-Write more tests
-Complete WIKI!
+1. Write more tests
+
+2. Complete WIKI!
